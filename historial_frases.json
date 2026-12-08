@@ -1,6 +1,7 @@
 {
   "usadas_arq": [
-    "La arquitectura no es un arte."
+    "La arquitectura no es un arte.",
+    "La arquitectura no es una cuestión de estilo, es una cuestión de ideas."
   ],
   "usadas_descontr": [
     "Yo no leo a Borges, no leo a Cortázar, leo a Sbaraglia y nada más.",
@@ -8,5 +9,5 @@
     "¡A la grande le puse Cuca!",
     "¡No vives de ensalada!"
   ],
-  "contador": 123
+  "contador": 124
 }
